@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Masajes | Bienestar y Relax</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+   <header class="site-header">
+      <div class="container header-grid">
+        <a class="brand" href="#">Masajes Bienestar</a>
+        <nav class="header-nav" aria-label="Navegación principal">
+          <a href="#servicios" class="nav-link">Servicios</a>
+          <a href="#testimonios" class="nav-link">Testimonios</a>
+          <a href="#contacto" class="nav-link">Reservar</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">🌙</button>
+          <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <nav id="mobile-nav" class="mobile-nav">
+      <button id="menu-close" class="menu-close" aria-label="Cerrar menú">✖</button>
+      
+      <a href="#servicios" class="mobile-nav-link">Servicios</a>
+      <a href="#testimonios" class="mobile-nav-link">Testimonios</a>
+      <a href="#contacto" class="mobile-nav-link">Reservar</a>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <h1>Relájate, reconecta y renueva tu energía</h1>
+            <p>
+              Ofrecemos masajes terapéuticos, relajantes y deportivos en un
+              ambiente profesional y cálido.
+            </p>
+            <div class="hero-cta">
+              <a class="btn primary" href="#servicios">Ver servicios</a>
+              <a class="btn" href="#contacto">Contacto</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <div class="hero-carousel">
+              <img src="img/img1.png" class="active" alt="Masaje relajante" />
+              <img src="img/img2.jpg" alt="Masaje descontracturante" />
+              <img src="img/img3.jpg" alt="Piedras calientes" />
+              <img src="img/img4.png" alt="Aromaterapia" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicios" class="container servicios">
+        <h2>Servicios</h2>
+        <p class="lead">
+          Elige el masaje que mejor se adapte a tus necesidades.
+        </p>
+        <div id="servicios-list" class="grid services-grid"></div>
+      </section>
+
+      <section id="testimonios" class="container testimonios">
+        <h2>Testimonios</h2>
+        <div class="testimonials-carousel" aria-label="Carrusel de testimonios">
+          <button class="carousel-control prev" aria-label="Anterior">‹</button>
+          <div class="carousel-track-wrapper">
+            <div class="carousel-track">
+              <article class="testimonial-card">
+                <p class="text">
+                  "La sesión fue exactamente lo que necesitaba: profesional y
+                  relajante."
+                </p>
+                <footer class="author">— Marta G.</footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="text">
+                  "Alivió mi dolor de cuello en pocas sesiones. Muy
+                  recomendable."
+                </p>
+                <footer class="author">— Luis P.</footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="text">
+                  "Ambiente limpio y tranquilo; el trato fue excepcional."
+                </p>
+                <footer class="author">— Carolina S.</footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="text">
+                  "Salí con mucha menos tensión y mejor movilidad. Volveré sin
+                  duda."
+                </p>
+                <footer class="author">— Javier M.</footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="text">
+                  "Me ayudaron a recuperarme tras una carrera; el masaje
+                  deportivo funcionó genial."
+                </p>
+                <footer class="author">— Paula R.</footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="text">
+                  "Atención personalizada y consejos útiles para seguir en
+                  casa."
+                </p>
+                <footer class="author">— Andrés C.</footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="text">
+                  "Un masaje descontracturante muy efectivo; sentí alivio
+                  inmediato."
+                </p>
+                <footer class="author">— Sonia L.</footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="text">
+                  "El drenaje linfático me ayudó con la retención de líquidos
+                  después de una operación."
+                </p>
+                <footer class="author">— Beatriz T.</footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="text">
+                  "Profesionales atentos y muy respetuosos. Recomendado para
+                  cualquiera que busque relajación real."
+                </p>
+                <footer class="author">— Marco D.</footer>
+              </article>
+              <article class="testimonial-card">
+                <p class="text">
+                  "Experiencia integral: ambiente, técnica y seguimiento. Me
+                  encantó."
+                </p>
+                <footer class="author">— Elena V.</footer>
+              </article>
+            </div>
+          </div>
+          <button class="carousel-control next" aria-label="Siguiente">
+            ›
+          </button>
+          <div class="carousel-dots" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section id="contacto" class="container contacto">
+        <h2>Reserva una sesión</h2>
+        <form
+          id="contact-form"
+          class="booking-form"
+          action="#"
+          onsubmit="handleBooking(event)"
+          novalidate
+        >
+          <div class="booking-grid">
+            <div class="field">
+              <input type="text" name="name" id="name" required />
+              <label for="name" class="floating-label">Nombre completo</label>
+            </div>
+
+            <div class="field">
+              <input type="email" name="email" id="email" required />
+              <label for="email" class="floating-label">Correo electrónico</label>
+            </div>
+
+            <div class="field">
+              <input
+                type="tel"
+                name="phone"
+                id="phone"
+                pattern="[0-9+()\-\s]{6,}"
+              />
+              <label for="phone" class="floating-label">Teléfono (opcional)</label>
+            </div>
+
+            <div class="field">
+              <select name="service" id="service-select" required>
+                <option value="">Cargando servicios...</option>
+              </select>
+              <label for="service-select" class="floating-label">Servicio</label>
+            </div>
+
+            <div class="field">
+              <input type="date" name="date" id="date" />
+              <label for="date" class="floating-label">Fecha preferida</label>
+            </div>
+
+            <div class="field full">
+              <textarea
+                name="notes"
+                id="notes"
+                rows="4"
+                placeholder="Escribe cualquier detalle relevante..."
+              ></textarea>
+              <label for="notes" class="floating-label">Comentarios</label>
+            </div>
+
+            <div class="field consent full">
+              
+                <input type="checkbox" name="consent" required /> <label for="consent">Acepto
+                recibir confirmación por email o teléfono.</label
+              >
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Enviar solicitud</button>
+            <div
+              id="form-success"
+              class="form-success"
+              aria-live="polite"
+              hidden
+            >
+              Solicitud enviada. Te contactaremos pronto.
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+<footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3>Masajes Bienestar</h3>
+          <p>Tu refugio de paz en la ciudad. Especialistas en terapias manuales para reconectar tu cuerpo y tu mente en un ambiente de calma absoluta.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <p>📍 Calle de la Relajación, 45, 08901 L'Hospitalet, Barcelona</p>
+          <p>📞 +34 612 345 678</p>
+          <p>✉️ <a href="mailto:hola@masajesbienestar.es">hola@masajesbienestar.es</a></p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Horario</h3>
+          <p><strong>Lunes a Viernes:</strong> 09:00 - 20:30</p>
+          <p><strong>Sábados:</strong> 10:00 - 15:00</p>
+          <p><strong>Domingos:</strong> Cerrado</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Masajes Bienestar. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
